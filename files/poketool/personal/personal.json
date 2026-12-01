@@ -15835,7 +15835,9 @@
       "greatMarshRate": 0,
       "color": 4,
       "flip": 1,
-      "tms": [],
+      "tms": [
+        10
+      ],
       "hms": []
     },
     {
@@ -15877,7 +15879,9 @@
       "greatMarshRate": 60,
       "color": 1,
       "flip": 0,
-      "tms": [],
+      "tms": [
+        20
+      ],
       "hms": []
     },
     {
@@ -28451,7 +28455,9 @@
       "greatMarshRate": 0,
       "color": 1,
       "flip": 0,
-      "tms": [],
+      "tms": [
+        20
+      ],
       "hms": []
     },
     {
@@ -32570,7 +32576,10 @@
       "greatMarshRate": 0,
       "color": 7,
       "flip": 0,
-      "tms": [],
+      "tms": [
+        10,
+        17
+      ],
       "hms": []
     },
     {
